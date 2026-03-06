@@ -1,0 +1,262 @@
+* {
+    font-family: 'Roboto Condensed', sans-serif;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+    margin: 5px;
+}
+
+.content {
+    border: none;
+    background-color: #3e6b74;
+    background-image: url(./img/main-pic.png);
+    background-repeat: no-repeat;
+    background-position: top center;
+}
+
+.head {
+    border: none;
+    height: 50px;
+    background-color: #2b3e42;
+    padding: 15px 30px;
+    display: flex;
+}
+
+.border-w {
+    border: none;
+    display: flex;
+    justify-content: center;
+}
+
+.img-img {
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    width: 80px;
+    height: 80px;
+    overflow: hidden;
+    background-color: white;
+    margin: auto;
+    margin: 0px 0px 20px 40%;
+}
+
+.Site-name {
+    margin: 0px;
+}
+
+.head2 {
+    text-align: end;
+    margin: 0px 25px;
+    font-size: 17px;
+    border: none;
+    margin: 0px 0px 0px 700px;
+}
+
+.b-img {
+    border: none;
+    text-align: center;
+    padding: 100px 0px;
+}
+
+.text-center {
+    text-align: center;
+    border: none;
+    color: white;
+    margin: 50px 0px 10px
+}
+
+.line {
+    border: 1px solid white;
+    width: 80px;
+    margin: 0px;
+    height: 0;
+}
+
+.box {
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.back {
+    background-image: url(./img/main-pic.png);
+    border: none;
+}
+
+.border-main {
+    padding: 0px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 70%;
+    margin: auto;
+}
+
+.img {
+    border: 3px black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 120px;
+    height: 120px;
+    overflow: hidden;
+
+}
+
+.last-color {
+    color: orange;
+    text-align: center;
+    padding: 0px 0px 0px 5px;
+}
+
+.border-last {
+    border: none;
+    background-color: #2b3e42;
+    text-align: center;
+    display: flex;
+    padding: 0px 29%;
+}
+
+.box1 {
+    margin: 0;
+    width: 50%;
+    border: 1px solid red;
+    text-align: center;
+    color: white;
+    background-color: red;
+    padding: 10px 40px;
+}
+
+.box2 {
+    margin: 0;
+    width: 50%;
+    border: 1px solid yellow;
+    color: white;
+    text-align: center;
+    background-color: yellow;
+    padding: 10px 40px;
+}
+
+.box3 {
+    margin: 0;
+    width: 50%;
+    border: 1px solid green;
+    text-align: center;
+    color: white;
+    background-color: green;
+    padding: 10px 40px;
+}
+
+.box4 {
+    margin: 0;
+    width: 50%;
+    border: 1px solid purple;
+    text-align: center;
+    color: white;
+    background-color: purple;
+    padding: 10px 40px;
+}
+
+.border-box {
+    border: none;
+    width: 300px;
+    margin: 60px;
+    padding: 30px 0px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 0px;
+    height: 350px;
+    background-color: #2a474c;
+
+}
+
+.border-line {
+    border: 5px solid red;
+    margin: 0px 0px 10px;
+}
+
+.border-line2 {
+    border: 5px solid yellow;
+    margin: 0px 0px 10px;
+}
+
+.border-line3 {
+    border: 5px solid green;
+    margin: 0px 0px 10px;
+}
+
+.border-mini {
+    border: 1px solid red;
+    padding: 10px;
+    background-color: red;
+}
+
+.border-mini2 {
+    border: 1px solid yellow;
+    padding: 10px;
+    background-color: yellow;
+}
+
+.border-mini3 {
+    border: 1px solid green;
+    padding: 10px;
+    background-color: green;
+}
+
+.text-size {
+    font-size: 41px;
+}
+
+.text-size1 {
+    font-size: 31px;
+}
+
+.text-size2 {
+    font-size: 17px;
+    border: 1px solid white;
+    padding: 10px;
+}
+
+.text-size3 {
+    font-size: 29px;
+}
+
+.text-size4 {
+    font-size: 21px;
+}
+
+.text-size5 {
+    font-size: 16px;
+    padding: 0px 20px;
+    margin: 20px;
+    color: #3e6b74;
+}
+
+.text-size9 {
+    font-size: 16px;
+    padding: 0px 20px;
+    margin: 20px;
+    color: white;
+}
+
+.text-size6 {
+    font-size: 15px;
+}
+
+.text-size7 {
+    font-size: 17px;
+}
+
+.text-size8 {
+    font-size: 25px;
+}
